@@ -22,6 +22,7 @@ import { StatusIcon } from '@/components/kit/StatusIcon'
 import { riseIn } from '@/components/kit/motion'
 
 const EVIDENCE_LABEL: Record<string, string> = {
+  livealumni: 'Confirmed by LiveAlumni',
   email: 'Email on file',
   address: 'Office address',
   business_address: 'Business address',
@@ -37,7 +38,7 @@ const EVIDENCE_LABEL: Record<string, string> = {
   state: 'State',
 }
 
-const STRONG = new Set(['employer', 'job_history', 'email', 'email_domain', 'phone', 'address', 'business_address'])
+const STRONG = new Set(['livealumni', 'employer', 'job_history', 'email', 'email_domain', 'phone', 'address', 'business_address'])
 
 const pct = (n: number, total: number) => (total ? Math.round((n / total) * 100) : 0)
 

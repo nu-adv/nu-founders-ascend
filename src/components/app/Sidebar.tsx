@@ -1,6 +1,6 @@
 import { useMemo, useState, type ReactNode } from 'react'
 import { motion } from 'motion/react'
-import { ChevronDown, CircleCheck, CircleDashed, CircleOff, Keyboard, LayoutGrid, Lock, Monitor, Moon, Sun, Users } from 'lucide-react'
+import { BadgeCheck, ChevronDown, CircleCheck, CircleDashed, CircleOff, Keyboard, LayoutGrid, Lock, Monitor, Moon, Sun, Users } from 'lucide-react'
 import { useTheme } from 'next-themes'
 import { cn } from '@/lib/utils'
 import { STATUS_LABEL } from '@/lib/columns'
@@ -88,6 +88,7 @@ export function Sidebar({ onNavigate }: { onNavigate?: () => void }) {
         </Section>
 
         <Section title="Saved views">
+          <NavItem dense icon={BadgeCheck} label="Confirmed by LiveAlumni" onClick={() => { setFilters({ ...EMPTY_FILTERS, evidence: ['livealumni'] }); nav('founders', 'in_ascend') }} />
           <NavItem dense icon={CircleCheck} label="Matched by email" onClick={() => { setFilters({ ...EMPTY_FILTERS, evidence: ['email'] }); nav('founders', 'in_ascend') }} />
           <NavItem dense icon={CircleDashed} label="Tier A founders" onClick={() => { setFilters({ ...EMPTY_FILTERS, tiers: ['Tier A'] }); nav('founders', 'all') }} />
           <NavItem dense icon={CircleOff} label="Undecided reviews" onClick={() => { setFilters({ ...EMPTY_FILTERS, decisions: ['undecided'] }); nav('founders', 'review') }} />

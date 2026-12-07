@@ -2,6 +2,7 @@ import { useState, type ReactNode } from 'react'
 import { motion } from 'motion/react'
 import {
   AtSign,
+  BadgeCheck,
   Phone,
   Briefcase,
   Building2,
@@ -30,6 +31,7 @@ import { CompanyLogo, FounderAvatar } from './visuals'
 import { ease } from '@/components/kit/motion'
 
 const EVIDENCE_ICON: Record<string, typeof Mail> = {
+  livealumni: BadgeCheck,
   employer: Briefcase,
   job_history: Briefcase,
   email: AtSign,
@@ -44,7 +46,7 @@ const EVIDENCE_ICON: Record<string, typeof Mail> = {
   middle: Type,
   phone: Phone,
 }
-const STRONG = new Set(['employer', 'job_history', 'email', 'email_domain', 'phone', 'address', 'business_address'])
+const STRONG = new Set(['livealumni', 'employer', 'job_history', 'email', 'email_domain', 'phone', 'address', 'business_address'])
 
 interface Props {
   founder: Founder

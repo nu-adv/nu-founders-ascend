@@ -15,6 +15,7 @@ import { StatusIcon } from '@/components/kit/StatusIcon'
 import { ease } from '@/components/kit/motion'
 
 export const EVIDENCE_LABELS: Record<string, string> = {
+  livealumni: 'LiveAlumni',
   employer: 'Employer',
   job_history: 'Job history',
   email: 'Email',
